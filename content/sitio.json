@@ -60,6 +60,10 @@
     {
       "pregunta": "¿Puedo traer los postres o la torta?",
       "respuesta": "Si, pueden traer su propia Torta, Postres y Dulces"
+    },
+    {
+      "pregunta": "¿Aceptan bandas en vivo?",
+      "respuesta": "No, en ninguno de los salones tenemos permitido bandas en vivo."
     }
   ]
 }
