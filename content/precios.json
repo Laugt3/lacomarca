@@ -9,7 +9,7 @@
   "salon_tc": {
     "nombre": "Salón Tres Cruces",
     "detalle": "Capacidad hasta 150 personas",
-    "precio_hora": 6300,
+    "precio_hora": 7000,
     "capacidad": 150
   },
   "salon_tc1": {
@@ -39,15 +39,15 @@
     "precio_persona": 550
   },
   "agregados_pizzetas": {
-    "precio_persona": 180,
+    "precio_persona": 200,
     "tablas": "Tablas de fiambres y arrolladitos",
     "chivitos": "Chivitos",
     "chorizos": "Picada de chorizos"
   },
-  "postre_unidad": 2700,
+  "postre_unidad": 2800,
   "extra_disco": {
     "nombre": "Discoteca",
-    "precio": 10000
+    "precio": 12000
   },
   "extra_pista": {
     "nombre": "Pista LED 4x3",
@@ -64,7 +64,7 @@
   },
   "extra_foto": {
     "nombre": "Fotografía",
-    "precio": 11000
+    "precio": 15000
   },
   "extra_mural": {
     "nombre": "+ Mural de firmas",
@@ -73,7 +73,7 @@
   },
   "extra_film": {
     "nombre": "Filmación",
-    "precio": 11000
+    "precio": 15000
   },
   "extra_civil": {
     "nombre": "+ Registro civil / Exteriores",
@@ -90,6 +90,13 @@
     "detalle": "2 horas",
     "precio": 6500
   },
+  "otros_extras": [
+    {
+      "nombre": "Panchoneta",
+      "detalle": "Variedad de Panchos al pan con toppings",
+      "precio": 250
+    }
+  ],
   "juego_living": 1300,
   "catering_propio": {
     "lena": 2500,
